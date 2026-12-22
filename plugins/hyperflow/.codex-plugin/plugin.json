@@ -1,0 +1,8 @@
+{
+  "name": "hyperflow",
+  "version": "0.1.0",
+  "description": "Query Hyperflow's indexed multichain data over MCP",
+  "author": { "name": "hyperflowfinance" },
+  "repository": "https://github.com/hyperflowfinance/hyperflow-plugins",
+  "mcpServers": "./.mcp.json"
+}

@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "hyperflow": { "type": "http", "url": "https://api.hyperflowlabs.com/mcp" }
+  }
+}

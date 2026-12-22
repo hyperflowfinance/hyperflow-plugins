@@ -1,0 +1,12 @@
+{
+  "name": "hyperflow",
+  "interface": { "displayName": "Hyperflow" },
+  "plugins": [
+    {
+      "name": "hyperflow",
+      "source": { "source": "local", "path": "./plugins/hyperflow" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Developer Tools"
+    }
+  ]
+}
