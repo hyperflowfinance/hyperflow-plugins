@@ -1,12 +1,21 @@
 {
   "name": "hyperflow",
-  "owner": { "name": "hyperflowfinance" },
-  "metadata": { "description": "Hyperflow plugins: indexed multichain data for AI agents" },
+  "owner": {
+    "name": "hyperflowfinance"
+  },
+  "metadata": {
+    "description": "Hyperflow plugins: indexed multichain data for AI agents"
+  },
   "plugins": [
     {
       "name": "hyperflow",
       "source": "./plugins/hyperflow",
       "description": "Query Hyperflow's indexed multichain data over MCP"
+    },
+    {
+      "name": "hyperflow-stage",
+      "source": "./plugins/hyperflow-stage",
+      "description": "Stage (test) environment of Hyperflow's indexed multichain data over MCP"
     }
   ]
 }

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hyperflow-stage": {
+      "type": "http",
+      "url": "https://stage.api.hyperflowlabs.com/mcp"
+    }
+  }
+}
