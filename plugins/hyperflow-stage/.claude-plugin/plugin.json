@@ -1,0 +1,9 @@
+{
+  "name": "hyperflow-stage",
+  "version": "0.1.0",
+  "description": "Stage (test) environment of Hyperflow's indexed multichain data over MCP",
+  "author": {
+    "name": "hyperflowfinance"
+  },
+  "repository": "https://github.com/hyperflowfinance/hyperflow-plugins"
+}

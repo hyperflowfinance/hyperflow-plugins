@@ -1,0 +1,9 @@
+{
+  "name": "hyperflow",
+  "version": "0.1.0",
+  "mcpServers": {
+    "hyperflow": {
+      "httpUrl": "https://api.hyperflowlabs.com/mcp"
+    }
+  }
+}
